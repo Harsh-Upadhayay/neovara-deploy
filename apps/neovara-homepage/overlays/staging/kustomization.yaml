@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: neovara-homepage-staging
+resources:
+  - ../../base
+images:
+  - name: ghcr.io/harsh-upadhayay/neovara-homepage
+    newTag: sha-b6c5d8e
+    digest: sha256:f24a5eed36f645d7a4778d809e8e75db605f98c73d846c28941150f6a440a858
